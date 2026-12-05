@@ -10,6 +10,12 @@ Site web communautaire inspiré des univers de fantasy magique. Projet original 
 
 ## Lancement
 
+### Windows (script automatique)
+
+Double-cliquez sur **`start.cmd`** (ou exécutez-le depuis un terminal) : il vérifie Node.js/npm, installe les dépendances au premier lancement, puis démarre le serveur de développement.
+
+### Manuel (Windows / macOS / Linux)
+
 ```bash
 npm install
 npm run dev        # serveur de développement (http://localhost:5173)
