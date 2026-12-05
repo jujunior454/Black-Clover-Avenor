@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
-import { navLinks } from '../../data/site'
+import { navLinks, site } from '../../data/site'
 import { useScrolled } from '../../hooks/useContent'
 import { BurgerIcon, CloseIcon, CloverGlyph } from '../effects/Glyphs'
 import SteamMenu from './SteamMenu'
