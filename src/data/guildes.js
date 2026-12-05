@@ -1,0 +1,78 @@
+export const guildes = [
+  {
+    id: 'aube-ecarlate',
+    name: 'L’Aube Écarlate',
+    motto: 'Frapper premier, durer toujours.',
+    accent: 'var(--red)',
+    emblem: 'sun',
+    founded: 'An I de la Fondation',
+    membersCount: 42,
+    description:
+      'Guilde d’élite offensive, l’Aube Écarlate forme les briseurs de siège du royaume. Ses mages sont les premiers sur le champ de bataille et les derniers à plier le genou. On rejoint l’Aube par le mérite seul : aucun titre, aucun héritage ne vaut une blessure honorable.',
+    values: ['Audace', 'Endurance', 'Fraternité d’armes'],
+    leader: 'Seraphine Duskwell',
+    members: [
+      { name: 'Seraphine Duskwell', role: 'Capitaine', magic: 'Magie de l’Aube' },
+      { name: 'Kaël Brannoc', role: 'Vice-capitaine', magic: 'Magie des Flammes' },
+      { name: 'Yuna Solmare', role: 'Mage de guerre', magic: 'Magie de la Tempête' },
+      { name: 'Bran Torvhen', role: 'Éclaireur', magic: 'Magie de l’Ombre' },
+    ],
+  },
+  {
+    id: 'serments-argent',
+    name: 'Les Serments d’Argent',
+    motto: 'Chaque parole gravée, chaque dette honorée.',
+    accent: 'var(--cyan)',
+    emblem: 'shield',
+    founded: 'An II de la Fondation',
+    membersCount: 38,
+    description:
+      'Juges et diplomates du royaume, les Serments d’Argent veillent au respect des Sceaux et arbitrent les conflits entre guildes. Leurs mages excellent dans les duels réglementés et la protection des cérémonies. Un serment passé devant eux ne se brise jamais impunément.',
+    values: ['Justice', 'Intégrité', 'Diplomatie'],
+    leader: 'Maëlle Vancourt',
+    members: [
+      { name: 'Maëlle Vancourt', role: 'Capitaine', magic: 'Magie des Runes' },
+      { name: 'Adrien Coeurlien', role: 'Arbitre du Conclave', magic: 'Magie Cristalline' },
+      { name: 'Iris Melwan', role: 'Archiviste', magic: 'Magie de l’Aube' },
+      { name: 'Dorian Falk', role: 'Duelliste', magic: 'Magie de la Tempête' },
+    ],
+  },
+  {
+    id: 'conclave-onyx',
+    name: 'Le Conclave d’Onyx',
+    motto: 'Ce que nous gardons ne se voit pas.',
+    accent: 'var(--violet-deep)',
+    emblem: 'eye',
+    founded: 'An IV de la Fondation',
+    membersCount: 26,
+    description:
+      'Guilde de surveillance fondée après la Ruée des Ombres, le Conclave d’Onyx traque les renégats et garde la Faille d’Onyx sous triple sceau. Ses effectifs sont modestes mais chacun de ses mages est un spécialiste : infiltrateurs, anti-mages, scelleurs.',
+    values: ['Vigilance', 'Sacrifice', 'Discrétion'],
+    leader: 'Noctis Ferren',
+    members: [
+      { name: 'Noctis Ferren', role: 'Capitaine', magic: 'Magie du Néant' },
+      { name: 'Liora Vayne', role: 'Scelleuse en chef', magic: 'Magie de l’Aube' },
+      { name: 'Tomaso Rikard', role: 'Infiltrateur', magic: 'Magie de l’Ombre' },
+      { name: 'Elna Corvain', role: 'Analyste', magic: 'Magie des Runes' },
+    ],
+  },
+  {
+    id: 'veille-astrale',
+    name: 'La Veille Astrale',
+    motto: 'Sous les étoiles, rien n’est oublié.',
+    accent: 'var(--gold)',
+    emblem: 'star',
+    founded: 'An VII de la Fondation',
+    membersCount: 34,
+    description:
+      'Savants, cartographes et guérisseurs : la Veille Astrale étudie le mana, soigne les blessés et cartographie les zones d’instabilité. On la sous-estime souvent en duel — jusqu’à ce que ses cercles de runes renversent le sort du combat.',
+    values: ['Savoir', 'Entraide', 'Curiosité'],
+    leader: 'Altan Vireo',
+    members: [
+      { name: 'Altan Vireo', role: 'Capitaine', magic: 'Magie des Runes' },
+      { name: 'Séléna Orval', role: 'Grande guérisseuse', magic: 'Magie Curative' },
+      { name: 'Perrin Loche', role: 'Cartographe du mana', magic: 'Magie Cristalline' },
+      { name: 'Mira Sundr', role: 'Astrologue', magic: 'Magie de la Tempête' },
+    ],
+  },
+]

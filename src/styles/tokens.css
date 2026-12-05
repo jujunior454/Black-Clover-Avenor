@@ -1,0 +1,42 @@
+:root {
+  --bg-0: #05060d;
+  --bg-1: #0a0b18;
+  --bg-2: #101224;
+  --bg-3: #161a33;
+
+  --ink: #ece9f7;
+  --ink-soft: #c9c5e0;
+  --muted: #9893b5;
+  --faint: #6b6789;
+
+  --violet: #a06bff;
+  --violet-deep: #6b3bd4;
+  --violet-glow: rgba(160, 107, 255, 0.35);
+  --red: #c22f45;
+  --red-deep: #7a1f30;
+  --red-glow: rgba(194, 47, 69, 0.3);
+  --gold: #f2c14e;
+  --gold-deep: #b98a2e;
+  --gold-glow: rgba(242, 193, 78, 0.28);
+  --cyan: #58c8e8;
+
+  --line: rgba(160, 107, 255, 0.14);
+  --line-strong: rgba(160, 107, 255, 0.3);
+
+  --font-display: 'Cinzel', 'Times New Roman', serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+
+  --radius-s: 8px;
+  --radius-m: 14px;
+  --radius-l: 22px;
+
+  --shadow-1: 0 4px 24px rgba(0, 0, 0, 0.45);
+  --shadow-2: 0 12px 48px rgba(0, 0, 0, 0.55);
+  --glow-violet: 0 0 32px var(--violet-glow);
+  --glow-gold: 0 0 32px var(--gold-glow);
+
+  --container: 1180px;
+  --header-h: 72px;
+
+  --ease-magic: cubic-bezier(0.22, 1, 0.36, 1);
+}
