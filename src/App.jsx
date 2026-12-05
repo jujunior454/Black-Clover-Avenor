@@ -2,6 +2,7 @@ import { useEffect } from 'react'
 import { Outlet, Route, Routes, useLocation } from 'react-router-dom'
 import Header from './components/layout/Header'
 import Footer from './components/layout/Footer'
+import { AuthProvider } from './context/AuthContext'
 import Home from './pages/Home'
 import Univers from './pages/Univers'
 import Grimoires from './pages/Grimoires'
@@ -15,6 +16,9 @@ import PersonnageDetail from './pages/PersonnageDetail'
 import Actualites from './pages/Actualites'
 import ActualiteDetail from './pages/ActualiteDetail'
 import Communaute from './pages/Communaute'
+import Connexion from './pages/Connexion'
+import Profil from './pages/Profil'
+import Candidature from './pages/Candidature'
 import Admin from './admin/Admin'
 import NotFound from './pages/NotFound'
 
@@ -44,7 +48,7 @@ function Layout() {
 
 export default function App() {
   return (
-    <>
+    <AuthProvider>
       <ScrollToTop />
       <Routes>
         <Route element={<Layout />}>
@@ -61,10 +65,13 @@ export default function App() {
           <Route path="/actualites" element={<Actualites />} />
           <Route path="/actualites/:id" element={<ActualiteDetail />} />
           <Route path="/communaute" element={<Communaute />} />
+          <Route path="/connexion" element={<Connexion />} />
+          <Route path="/profil" element={<Profil />} />
+          <Route path="/candidature" element={<Candidature />} />
           <Route path="/administration" element={<Admin />} />
           <Route path="*" element={<NotFound />} />
         </Route>
       </Routes>
-    </>
+    </AuthProvider>
   )
 }

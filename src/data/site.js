@@ -67,5 +67,5 @@ export const navLinks = [
   { to: '/guildes', label: 'Guildes' },
   { to: '/personnages', label: 'Personnages' },
   { to: '/actualites', label: 'Actualités' },
-  { to: '/communaute', label: 'Communauté' },
+  { to: '/candidature', label: 'Candidature' },
 ]

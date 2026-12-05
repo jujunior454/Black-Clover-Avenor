@@ -631,3 +631,277 @@
   color: var(--violet);
   flex-shrink: 0;
 }
+
+/* ---------- Menu Steam ---------- */
+.steam-menu {
+  position: relative;
+}
+
+.steam-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.35rem 0.8rem 0.35rem 0.4rem;
+  background: rgba(16, 18, 36, 0.7);
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  color: var(--ink);
+  font-size: 0.88rem;
+  cursor: pointer;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.steam-chip:hover {
+  border-color: var(--violet);
+  box-shadow: 0 0 18px var(--violet-glow);
+}
+
+.steam-chip__avatar {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid var(--line-strong);
+}
+
+.steam-chip__avatar--fallback {
+  display: grid;
+  place-items: center;
+  font-family: var(--font-display);
+  font-weight: 700;
+  color: var(--violet);
+  background: rgba(160, 107, 255, 0.12);
+}
+
+.steam-chip__name {
+  max-width: 140px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.steam-chip__chevron {
+  width: 14px;
+  color: var(--muted);
+  transition: transform 0.3s var(--ease-magic);
+}
+
+.steam-chip[aria-expanded='true'] .steam-chip__chevron {
+  transform: rotate(180deg);
+}
+
+.steam-menu__dropdown {
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+  min-width: 190px;
+  background: rgba(10, 11, 24, 0.97);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-m);
+  box-shadow: var(--shadow-2);
+  display: grid;
+  padding: 0.4rem;
+  z-index: 50;
+  animation: page-in 0.25s var(--ease-magic) both;
+}
+
+.steam-menu__dropdown a,
+.steam-menu__dropdown button {
+  padding: 0.6rem 0.9rem;
+  border-radius: var(--radius-s);
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+  text-align: left;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.steam-menu__dropdown a:hover,
+.steam-menu__dropdown button:hover {
+  background: rgba(160, 107, 255, 0.12);
+  color: #fff;
+}
+
+.steam-chip--ghost {
+  width: 92px;
+  height: 34px;
+  border-radius: 999px;
+  background: rgba(16, 18, 36, 0.5);
+  border: 1px solid var(--line);
+  display: inline-block;
+}
+
+@media (max-width: 1080px) {
+  .steam-chip__name {
+    display: none;
+  }
+
+  .mobile-menu__auth {
+    margin-top: 1.4rem;
+    display: grid;
+    justify-items: center;
+  }
+}
+
+/* ---------- Page connexion ---------- */
+.auth-page {
+  min-height: calc(100svh - var(--header-h));
+  display: grid;
+  place-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.auth-panel {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  max-width: 560px;
+  padding: 2.5rem 1.5rem;
+}
+
+.auth-panel h1 {
+  font-size: clamp(1.9rem, 5vw, 2.8rem);
+}
+
+.auth-panel .lead {
+  margin-inline: auto;
+}
+
+/* ---------- Formulaires ---------- */
+.form {
+  display: grid;
+  gap: 1.2rem;
+}
+
+.form__row {
+  display: grid;
+  grid-template-columns: 1fr 130px;
+  gap: 1.2rem;
+}
+
+.form__field {
+  display: grid;
+  gap: 0.45rem;
+}
+
+.form__field > span {
+  font-size: 0.8rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gold);
+  font-family: var(--font-display);
+}
+
+.form__field--small {
+  max-width: 130px;
+}
+
+.input,
+.form__field input,
+.form__field textarea {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  background: rgba(5, 6, 13, 0.6);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-s);
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 0.95rem;
+  resize: vertical;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.input::placeholder,
+.form__field input::placeholder,
+.form__field textarea::placeholder {
+  color: var(--faint);
+}
+
+.input:focus,
+.form__field input:focus,
+.form__field textarea:focus {
+  outline: none;
+  border-color: var(--violet);
+  box-shadow: 0 0 0 3px rgba(160, 107, 255, 0.15), 0 0 18px var(--violet-glow);
+}
+
+.input--error,
+.form__field .input--error {
+  border-color: var(--red);
+}
+
+.form__error {
+  font-style: normal;
+  font-size: 0.8rem;
+  color: var(--red);
+}
+
+.form__meta {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.form .btn {
+  justify-self: start;
+}
+
+@media (max-width: 560px) {
+  .form__row {
+    grid-template-columns: 1fr;
+  }
+
+  .form__field--small {
+    max-width: none;
+  }
+}
+
+/* ---------- Console admin : candidatures ---------- */
+.admin-cand {
+  padding: 0;
+}
+
+.admin-cand__head {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  align-items: center;
+  justify-content: space-between;
+  background: none;
+  border: none;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  padding: 1.2rem 1.5rem;
+  cursor: pointer;
+}
+
+.admin-cand__id {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.admin-cand__meta {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.admin-cand__body {
+  border-top: 1px solid var(--line);
+  padding: 1.4rem 1.5rem 1.6rem;
+}
+
+.admin-cand__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+}
+
+.admin-cand__actions .btn {
+  padding: 0.55rem 1.3rem;
+  font-size: 0.8rem;
+}

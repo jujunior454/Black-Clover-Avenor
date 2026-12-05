@@ -1,8 +1,9 @@
 import { useEffect, useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
-import { navLinks, site } from '../../data/site'
+import { navLinks } from '../../data/site'
 import { useScrolled } from '../../hooks/useContent'
 import { BurgerIcon, CloseIcon, CloverGlyph } from '../effects/Glyphs'
+import SteamMenu from './SteamMenu'
 
 export default function Header() {
   const scrolled = useScrolled()
@@ -44,9 +45,7 @@ export default function Header() {
             ))}
           </nav>
 
-          <Link to="/communaute" className="btn btn--primary header__cta">
-            Rejoindre
-          </Link>
+          <SteamMenu />
 
           <button
             type="button"
@@ -76,6 +75,9 @@ export default function Header() {
                 {link.label}
               </NavLink>
             ))}
+            <div className="mobile-menu__auth">
+              <SteamMenu />
+            </div>
           </nav>
         </div>
       )}

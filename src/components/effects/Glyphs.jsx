@@ -134,6 +134,22 @@ export function CheckIcon({ className }) {
   )
 }
 
+export function SteamIcon({ className }) {
+  return (
+    <svg viewBox="0 0 24 24" fill="currentColor" className={className} aria-hidden="true">
+      <path d="M11.98 2C6.7 2 2.36 6.03 2 11.22l5.36 2.21a2.98 2.98 0 0 1 1.7-.53h.15l2.38-3.44v-.05a3.99 3.99 0 1 1 3.99 3.99h-.09l-3.39 2.42v.12a3 3 0 0 1-5.95.42L2.3 14.6A10 10 0 1 0 11.98 2Zm-4.6 14.16.9.37a2.24 2.24 0 1 0 1.23-3.02l.94.39a1.65 1.65 0 1 1-1.27 3.04l-1.8-.78Zm9.94-6.03a2.66 2.66 0 1 0-5.32 0 2.66 2.66 0 0 0 5.32 0Zm-4.65 0a2 2 0 1 1 4 0 2 2 0 0 1-4 0Z"/>
+    </svg>
+  )
+}
+
+export function ChevronIcon({ className }) {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" className={className} aria-hidden="true">
+      <path d="m6 9 6 6 6-6" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  )
+}
+
 export function DiscordIcon({ className }) {
   return (
     <svg viewBox="0 0 24 24" fill="currentColor" className={className} aria-hidden="true">
